@@ -1,10 +1,10 @@
 {
   "name": "@hoangvu12/claude-clean",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Clean up Claude Code data and reclaim disk space",
   "type": "module",
   "bin": {
-    "claude-clean": "./dist/claude-clean.js"
+    "claude-clean": "dist/claude-clean.js"
   },
   "files": [
     "dist"
